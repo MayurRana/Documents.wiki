@@ -1,6 +1,8 @@
 Maven ArchTypes: 
-Archtype is Default Project Structure. 
-When we create a project with an Archtye, one specific project stucture will be created by Maven. 
-ArchType is Maven Project templating Toolkit.
+- Archtype is Default Project Structure. 
+- When we create a project with an Archtye, one specific project stucture will be created by Maven. 
+- ArchType is Maven Project templating Toolkit.
+
+Links
 https://maven.apache.org/archetypes/index.html
 
